@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+
+test_data/
+nero_vla_data/
+*.mp4
+*.jsonl
+
+.DS_Store
