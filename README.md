@@ -1,4 +1,4 @@
-# Nero VLA Station
+# Nero_Datacollecting
 
 Minimal local recorder for AgileX Nero teleoperation data.
 
